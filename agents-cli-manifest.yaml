@@ -1,0 +1,13 @@
+name: "shopguard-ops-agent"
+acli_version: "1.1.0"
+agent_directory: "app"
+region: "us-east1"
+base_template: "adk"
+generated_at: "2026-12-24T17:28:51.999582+00:00"
+language: "python"
+create_params:
+  deployment_target: "cloud_run"
+  session_type: "cloud_sql"
+  cicd_runner: "github_actions"
+  is_a2a: true
+  agent_guidance_filename: "GEMINI.md"
